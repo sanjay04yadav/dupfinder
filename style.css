@@ -267,7 +267,7 @@ h2 { font-size: clamp(1.6rem, 3.2vw, 2.2rem); letter-spacing: -0.02em; line-heig
 .b-card .proof {
   margin-top: 14px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: .68rem; color: var(--accent); background: var(--card-2);
-  border-radius: 9px; padding: 8px 10px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  border-radius: 9px; padding: 8px 10px; overflow-wrap: anywhere; line-height: 1.5;
 }
 
 /* ── founder letter ── */

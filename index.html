@@ -3,29 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DupFinder — Find every duplicate. Trust every delete.</title>
-<meta name="description" content="DupFinder finds duplicate, similar, blurry, and oversized photos, videos, and files on your iPhone — entirely on-device. Free forever. No subscription. No tracking. No uploads. Ever.">
-<link rel="alternate" hreflang="de" href="https://getdupfinder.com/de/">
+<title>Find Duplicate Files on iPhone — Free | DupFinder</title>
+<meta name="description" content="Find duplicate files, photos, videos and contacts on iPhone and iPad. Nine on-device tools. Free: no subscription, no account, and the app collects nothing.">
 <link rel="alternate" hreflang="en" href="https://getdupfinder.com/">
-<meta name="apple-itunes-app" content="app-id=6796116419">
+<link rel="alternate" hreflang="de" href="https://getdupfinder.com/de/">
+<link rel="alternate" hreflang="x-default" href="https://getdupfinder.com/">
+<meta name="apple-itunes-app" content="app-id=6796116419, affiliate-data=ct=web-en-banner">
 <link rel="canonical" href="https://getdupfinder.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DupFinder">
-<meta property="og:title" content="DupFinder — Find every duplicate. Trust every delete.">
-<meta property="og:description" content="Free forever. No subscription. No tracking. The iPhone cleaner that proves every duplicate with SHA-256 — and collects 0 bytes of your data.">
+<meta property="og:title" content="Find duplicate files on iPhone and iPad — DupFinder">
+<meta property="og:description" content="Duplicate photos, videos, files and contacts, found on your own device. You see the matching copies, and what made them a match, before anything is deleted. Free — no subscription, no account.">
 <meta property="og:url" content="https://getdupfinder.com/">
 <meta property="og:image" content="https://getdupfinder.com/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="DupFinder — Find every duplicate. Trust every delete.">
-<meta name="twitter:description" content="Free forever. No subscription. No tracking. The iPhone cleaner that proves every duplicate with SHA-256 — and collects 0 bytes of your data.">
+<meta name="twitter:title" content="Find duplicate files on iPhone and iPad — DupFinder">
+<meta name="twitter:description" content="Finds duplicate photos, videos, files and contacts on iPhone and iPad. You see each match before you delete it. Free, no subscription, no account.">
 <meta name="twitter:image" content="https://getdupfinder.com/assets/og.png">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"DupFinder",
+"operatingSystem":"iOS 17.0 or later","applicationCategory":"UtilitiesApplication",
+"url":"https://getdupfinder.com/","installUrl":"https://apps.apple.com/app/id6796116419",
+"inLanguage":["en","de","hi"],
+"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
+"publisher":{"@type":"Organization","name":"TechNow GmbH","address":{"@type":"PostalAddress","addressLocality":"Berlin","addressCountry":"DE"}}}
+</script>
 <script>
   (function () {
     try {
@@ -48,11 +57,11 @@
       DupFinder
     </a>
     <div class="nav-links">
-      <a href="#story">Story</a>
       <a href="#features">Features</a>
       <a href="#privacy">Privacy</a>
+      <a href="#story">Story</a>
       <a href="#faq">FAQ</a>
-      <a class="nav-cta" href="https://apps.apple.com/app/id6796116419">Get the app</a>
+      <a class="nav-cta" href="https://apps.apple.com/app/id6796116419?ct=web-en-nav&amp;mt=8">Get the app</a>
     </div>
     <div class="nav-lang">
       <span>EN</span>
@@ -66,14 +75,15 @@
   <canvas id="hexfield" aria-hidden="true"></canvas>
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow"><span class="dot"></span>Now on the App Store · Free forever</span>
-      <h1>Find every duplicate.<br><span class="grad">Trust every delete.</span></h1>
-      <p class="tagline">DupFinder clears duplicate, similar, blurry, and oversized photos, videos, and files from your iPhone — entirely on your device. Free forever. No subscription. No tracking.</p>
+      <span class="eyebrow"><span class="dot"></span>On the App Store · Free, no subscription</span>
+      <h1>Find duplicate files.<br><span class="grad">Get your storage back.</span></h1>
+      <p class="tagline">DupFinder finds duplicate photos, videos, files and contacts on your iPhone and iPad. Before you delete anything, you see the matching copies and what made them a match. The app has no networking code at all, so nothing can leave your device.</p>
+      <p class="scope">Photos · Videos · Files &amp; iCloud Drive · Contacts</p>
       <div class="cta-row">
-        <a class="cta glow" href="https://apps.apple.com/app/id6796116419">Download on the App Store</a>
-        <a class="cta ghost" href="#story">Why it's free →</a>
+        <a class="cta glow" href="https://apps.apple.com/app/id6796116419?ct=web-en-hero&amp;mt=8">Download on the App Store</a>
+        <a class="cta ghost" href="#features">See how a match is proven &rarr;</a>
       </div>
-      <p class="cta-note">iOS 17+ · free, no subscription, no account</p>
+      <p class="cta-note">iPhone and iPad · iOS 17 or later · free, no subscription, no in-app purchases, no account</p>
     </div>
 
     <div class="phone-stage reveal">
@@ -81,18 +91,18 @@
         <div class="screen">
           <picture>
             <source srcset="assets/exact_dark.png" media="(prefers-color-scheme: dark)">
-            <img src="assets/exact_light.png" width="1206" height="2622"
-                 alt="DupFinder's Photo Duplicates screen: 4.9 MB reclaimable in 9 duplicate groups, each group labeled with its SHA-256 content hash">
+            <img src="assets/exact_light.png" width="664" height="1444"
+                 alt="DupFinder&#x27;s Photo Duplicates screen on iPhone: 4.9 MB reclaimable across 9 duplicate groups, with a Keep newest button. The first group lists 3 copies of the same photo, 674 KB each, under the first 12 characters of their shared content hash. Tabs at the bottom: Home, Exact, Similar, Screenshots, Large.">
           </picture>
         </div>
       </div>
       <div class="pairproof" id="pairproof" aria-hidden="true">
         <div class="pp-cards">
-          <div class="pp-card pp-1"><img src="assets/pair.jpg" alt=""></div>
-          <div class="pp-card pp-2"><img src="assets/pair.jpg" alt=""></div>
+          <div class="pp-card pp-1"><img src="assets/t1.jpg" alt=""></div>
+          <div class="pp-card pp-2"><img src="assets/t5.jpg" alt=""></div>
         </div>
         <div class="pp-hash"></div>
-        <span class="pp-chip">✓ byte-for-byte identical — keep one</span>
+        <span class="pp-chip">&check; Same content fingerprint — keep one copy</span>
       </div>
     </div>
   </div>
@@ -109,89 +119,90 @@
         <span class="found" id="scanfound"></span>
       </div>
       <div class="scan-row" id="scanrow">
-        <div class="scan-ph"><img src="assets/t1.jpg" alt=""><span class="tag">7a221139…</span></div>
-        <div class="scan-ph"><img src="assets/t2.jpg" alt=""><span class="tag">c41a90ef…</span></div>
-        <div class="scan-ph"><img src="assets/t3.jpg" alt=""><span class="tag">0b77d1a2…</span></div>
-        <div class="scan-ph"><img src="assets/t4.jpg" alt=""><span class="tag">e39f42bb…</span></div>
-        <div class="scan-ph"><img src="assets/t5.jpg" alt=""><span class="tag">7a221139…</span></div>
-        <div class="scan-ph"><img src="assets/t6.jpg" alt=""><span class="tag">918cc0d4…</span></div>
-        <div class="scan-ph"><img src="assets/t7.jpg" alt=""><span class="tag">5d20af71…</span></div>
-        <div class="scan-ph"><img src="assets/t8.jpg" alt=""><span class="tag">ab6631f8…</span></div>
+        <div class="scan-ph"><img src="assets/t1.jpg" alt=""><span class="tag">247e9262&hellip;</span></div>
+        <div class="scan-ph"><img src="assets/t2.jpg" alt=""><span class="tag">c41a90ef&hellip;</span></div>
+        <div class="scan-ph"><img src="assets/t3.jpg" alt=""><span class="tag">0b77d1a2&hellip;</span></div>
+        <div class="scan-ph"><img src="assets/t4.jpg" alt=""><span class="tag">e39f42bb&hellip;</span></div>
+        <div class="scan-ph"><img src="assets/t5.jpg" alt=""><span class="tag">247e9262&hellip;</span></div>
+        <div class="scan-ph"><img src="assets/t6.jpg" alt=""><span class="tag">918cc0d4&hellip;</span></div>
+        <div class="scan-ph"><img src="assets/t7.jpg" alt=""><span class="tag">5d20af71&hellip;</span></div>
+        <div class="scan-ph"><img src="assets/t8.jpg" alt=""><span class="tag">ab6631f8&hellip;</span></div>
         <div class="scan-beam" id="scanbeam"></div>
       </div>
-      <div class="scan-verdict" id="scanverdict">✓ duplicate pair found — same hash 7a221139… · photos 1 &amp; 5 are byte-for-byte identical</div>
+      <div class="scan-verdict" id="scanverdict">&check; Duplicate pair found — photos 1 and 5 share the fingerprint 247e92620638…</div>
     </div>
   </div>
 
   <div class="wrap">
     <div class="stats reveal">
-      <div class="stat"><b>0 bytes</b><small>of your data collected — ever</small></div>
-      <div class="stat"><b>$0</b><small>forever · no subscription</small></div>
-      <div class="stat"><b><span data-count="7">7</span> tools</b><small>duplicates to compression</small></div>
-      <div class="stat"><b><span data-count="30">30</span> days</b><small>every delete recoverable</small></div>
+      <div class="stat"><b>SHA-256</b><small>The content fingerprint that decides every exact match — printed on each group in the app</small></div>
+      <div class="stat"><b><span data-count="9">9</span> tools</b><small>Photos, videos, files, contacts, screenshots — and a full-size iPad app</small></div>
+      <div class="stat"><b>Data Not Collected</b><small>Apple&#x27;s own privacy label for DupFinder on the App Store. Their words, not ours.</small></div>
+      <div class="stat"><b>Free</b><small>No subscription, no in-app purchases, no account. No servers to run, so nothing to bill you for.</small></div>
     </div>
   </div>
 </header>
 
-<section id="story">
-  <div class="wrap">
-    <p class="sec-kicker" style="text-align:center">A note from the person who built this</p>
-    <h2 style="text-align:center; margin-bottom:34px">Why this app exists — and why it's free</h2>
-    <div class="letter reveal">
-      <p>Last year I started making videos — teaching myself content production, shooting take after take after take. My iPhone was permanently full. Right when I wanted to film, right when something worth capturing happened: <em>Storage Almost Full.</em></p>
-      <p>So I did what everyone does — I looked at cleaner apps. Every single one wanted $5–10 a month, or my data, or both. To delete files. On my own phone. <span class="aside">We're all paying for enough subscriptions already — and if you're also paying for Tinder, honestly, that's expensive enough.</span></p>
-      <p>I've built software for 14 years. I grew up in India and have lived in Berlin for more than a decade, where I lead technology at a company. So I spent my evenings building the cleaner I wanted: one that runs entirely on your phone. <strong>No servers, no accounts, no data collection — which is exactly why it can be free. It costs me nothing to run, so it costs you nothing to use.</strong></p>
-      <p>And one thing I can't ignore: back home in India, a lot of people pay for their iPhone in monthly installments — to banks, sometimes to money lenders. Someone who is still paying off their phone should not pay again every month just to manage its storage. Not in India, not in Germany, not anywhere.</p>
-      <p>DupFinder isn't magic, and it doesn't pretend to be. It does what's honestly possible on an iPhone: finds exact duplicates with mathematical proof, groups similar shots, scores blurry photos, compresses heavy videos. The rest is in your hands — and your photos never leave your phone, because there is nothing in this app that could ever send them anywhere.</p>
-      <div class="sig">
-        <span class="ava">S</span>
-        <span><b>Sanjay Yadav</b><small>Founder · saving money for people</small></span>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section id="features">
   <div class="wrap">
-    <p class="sec-kicker">Seven tools, one app</p>
-    <h2>Everything the paid cleaners do.<br>Nothing they shouldn't.</h2>
-    <p class="lead">Every scan runs on your iPhone's own chip. Nothing is uploaded, because nothing can be.</p>
+    <p class="sec-kicker">Nine tools, one free app — photos, videos, files, contacts</p>
+    <h2>A duplicate file finder<br>that shows its work.</h2>
+    <p class="lead">Every scan runs on your iPhone or iPad itself, and the tools that can prove a match come first — the two that rely on judgement are labelled as judgement.</p>
     <div class="bento reveal">
+      <p class="grouplabel">Decided by the file&#x27;s own content</p>
       <div class="b-card hero-card">
         <span class="icon"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 4H6a2 2 0 0 0-2 2v10"/></svg></span>
-        <h3>Exact duplicates — with proof</h3>
-        <p>Every photo, video, and file compared by SHA-256 content fingerprint. A match means byte-for-byte identical — never a guess. Tap any group and see the hash yourself.</p>
-        <div class="proof">SHA-256 · 7a22113996bc… · 3 copies · 674 KB each</div>
+        <h3>Exact duplicate photos and videos — proven, not guessed</h3>
+        <p>DupFinder reads each photo and video&#x27;s original file and reduces it to a SHA-256 hash. Only identical hashes are grouped, and every group shows the first 12 characters of its own hash, so you can check the match before you clear it. Swipe a group right and it goes on the keep list — Exact and Similar stop offering it until you take it off again.</p>
+        <div class="proof">SHA-256 · 7a22113996bc… · 3 copies · 674 KB each · Keep newest</div>
       </div>
       <div class="b-card hero-card">
-        <span class="icon"><svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="13" rx="2"/><path d="M7 4h10"/><circle cx="9" cy="12" r="1.4"/><path d="M4 17l5-4 4 3 3-2 4 3"/></svg></span>
-        <h3>Similar shots</h3>
-        <p>On-device visual analysis groups retakes and bursts. Adjustable sensitivity re-groups instantly, and swipe mode makes review fast — keep the best, clear the rest.</p>
+        <span class="icon"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>
+        <h3>Duplicate files in any folder you pick</h3>
+        <p>Pick any folder from the Files app, including iCloud Drive, and the same exact-match engine hashes the whole of every document and download. Deleting asks iOS for the Trash first. If iOS refuses the file is removed outright, and the app cannot tell you afterwards which of the two happened — so treat a folder delete as final.</p>
+        <div class="proof">Hidden files, symbolic links and app packages are skipped, and so is anything of zero bytes.</div>
       </div>
-      <div class="b-card">
+      <div class="b-card wide">
         <span class="icon"><svg viewBox="0 0 24 24"><path d="M4 8V6a2 2 0 0 1 2-2h2"/><path d="M16 4h2a2 2 0 0 1 2 2v2"/><path d="M20 16v2a2 2 0 0 1-2 2h-2"/><path d="M8 20H6a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></span>
-        <h3>Screenshots</h3>
-        <p>iOS tags screenshots natively, so the grid is exact. Smart selects like “older than 1 month.”</p>
+        <h3>Screenshots, identified exactly</h3>
+        <p>iOS tags a screenshot the moment you take one, so this list is exact rather than estimated. Smart picks select the obvious ones for you, like every screenshot older than a month, and you can still add or drop any single shot.</p>
       </div>
-      <div class="b-card">
+      <div class="b-card wide">
+        <span class="icon"><svg viewBox="0 0 24 24"><path d="M16 20v-1a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v1"/><circle cx="10" cy="7" r="3.2"/><path d="M19 8h3"/><path d="M19 12h3"/><path d="M19 16h3"/></svg></span>
+        <h3>Duplicate contacts, merged only on your say-so</h3>
+        <p>Matches entries that share a phone number, an email address or a full name. A merge preview shows which contact survives and exactly which numbers and emails get copied onto it, and nothing is written to your address book until you say so.</p>
+        <div class="proof">Contacts have no Recently Deleted, so the merge preview is the only check — read it before you confirm.</div>
+      </div>
+      <p class="grouplabel">Decided by judgement — then by you</p>
+      <div class="b-card wide">
+        <span class="icon"><svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="13" rx="2"/><path d="M7 4h10"/><circle cx="9" cy="12" r="1.4"/><path d="M4 17l5-4 4 3 3-2 4 3"/></svg></span>
+        <h3>Similar shots, grouped and swipeable</h3>
+        <p>On-device analysis compares each photo with the photos taken within two minutes of it, then groups the near-identical ones. Sensitivity is yours to move, and swipe review is built for speed: keep the best, clear the rest.</p>
+        <div class="proof">A judgement call, not a hash. One group can run across a long stretch of a shoot, so look before you clear it.</div>
+      </div>
+      <div class="b-card wide">
         <span class="icon"><svg viewBox="0 0 24 24"><path d="M12 3s6 6.3 6 10a6 6 0 0 1-12 0c0-3.7 6-10 6-10z"/><path d="M9.5 13.5a2.5 2.5 0 0 0 2.5 2.5"/></svg></span>
-        <h3>Blurry photos</h3>
-        <p>Every photo gets a sharpness score. Review the blurriest first, clear them in bulk.</p>
+        <h3>Blurry photos, scored and ranked</h3>
+        <p>Each photo gets an on-device sharpness score; screenshots are skipped and videos are never scored. The blurriest come first so you can clear a run of them at once, with the thumbnail right there for the shots where soft focus was the point.</p>
+        <div class="proof">Photos only. A low score can also mean a deliberately soft background, which is why the thumbnail sits beside it.</div>
       </div>
+      <p class="grouplabel">Also in the app</p>
       <div class="b-card">
         <span class="icon"><svg viewBox="0 0 24 24"><path d="M4 12l2.2-6a2 2 0 0 1 1.9-1.4h7.8a2 2 0 0 1 1.9 1.4L20 12"/><rect x="4" y="12" width="16" height="7" rx="2"/><path d="M8 15.5h.01"/><path d="M12 15.5h4"/></svg></span>
-        <h3>Large files</h3>
-        <p>Biggest media first. Compress videos, convert Live Photos — with an honest savings report.</p>
+        <h3>Large files, with the saving measured afterwards</h3>
+        <p>Biggest media first. Oversized videos can be compressed and Live Photos reduced to stills; you see the estimate first, the measured result afterwards, and every run stays in a history you can scroll back through.</p>
+        <div class="proof">A compressed video is saved as a new item and the original removed — and only when the new one is genuinely smaller.</div>
       </div>
-      <div class="b-card wide">
-        <span class="icon"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>
-        <h3>Files &amp; iCloud Drive</h3>
-        <p>Pick any folder from the Files app and run the same exact-match engine on documents and downloads — the tool almost no cleaner offers.</p>
+      <div class="b-card">
+        <span class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/><path d="M8 14h3"/><path d="M14 17h2"/></svg></span>
+        <h3>Review by month, one sweep at a time</h3>
+        <p>Swipe through one month at a time: left deletes, right keeps, and nothing is removed until you confirm at the end. Each pass starts from your whole library again, so it is a sweep rather than a queue that empties.</p>
+        <div class="proof">Optional weekly or monthly reminder, if you want the sweep to come back round on its own.</div>
       </div>
-      <div class="b-card wide">
-        <span class="icon"><svg viewBox="0 0 24 24"><path d="M9 14l-4-4 4-4"/><path d="M5 10h9a5 5 0 0 1 0 10h-3"/></svg></span>
-        <h3>Safe by default</h3>
-        <p>Deletions go to Recently Deleted — recoverable for 30 days. Every result is verified and reported: “deleted 200 of 200,” or the real reason why not.</p>
+      <div class="b-card">
+        <span class="icon"><svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2.5"/><path d="M11 18.5h2"/><path d="M8 7h8"/><path d="M8 11h5"/></svg></span>
+        <h3>The whole app, full size on iPad</h3>
+        <p>All nine tools, laid out for the larger screen with a sidebar beside the results instead of a phone layout stretched to fit. One free download covers iPhone and iPad on iOS 17 or later.</p>
       </div>
     </div>
 
@@ -199,18 +210,18 @@
       <div class="scrolly-steps" id="scrollysteps">
         <div class="step active">
           <div class="kicker">See</div>
-          <h3>One honest dashboard</h3>
-          <p>Your whole storage, broken down truthfully — what the app can clean, what only iOS can, and never a fake "boost" button. The number at the center is what you can actually get back.</p>
+          <h3>What you can actually get back</h3>
+          <p>The dashboard separates what DupFinder can clear from what only iOS can. No iPhone app can empty another app&#x27;s cache or speed up a phone, because iOS does not allow it — so the figure in the middle is the space you can really recover.</p>
         </div>
         <div class="step">
-          <div class="kicker">Prove</div>
-          <h3>Duplicates with receipts</h3>
-          <p>Every duplicate group shows its SHA-256 content hash. Same hash, same file — you can verify it yourself. "Keep newest" selects the rest in one tap.</p>
+          <div class="kicker">Check</div>
+          <h3>Every group carries its hash</h3>
+          <p>Open any exact group and the first 12 characters of its SHA-256 hash sit at the top, with the number of copies and the size of each. Same hash, same file content. Keep newest then selects everything else in one tap.</p>
         </div>
         <div class="step">
           <div class="kicker">Decide</div>
-          <h3>Swipe through a month in minutes</h3>
-          <p>Left deletes, right keeps — and nothing is removed until you confirm at the end. Every delete lands in Recently Deleted, recoverable for 30 days.</p>
+          <h3>A month at a time, then one confirmation</h3>
+          <p>Left deletes, right keeps, and nothing leaves your library until you confirm at the end. Photos and videos then go to Recently Deleted, where iOS keeps them for 30 days.</p>
         </div>
       </div>
       <div class="scrolly-phone">
@@ -218,9 +229,9 @@
           <div>
             <div class="frame">
               <div class="frame-screen" id="scrollyscreen">
-                <img class="base show" src="assets/home_light.png" alt="DupFinder dashboard">
-                <img src="assets/exact_light.png" loading="lazy" alt="Exact duplicates with SHA-256 hashes">
-                <img src="assets/swipe_light.png" loading="lazy" alt="Swipe review — keep or delete">
+                <img class="base show" src="assets/home_light.png" width="664" height="1444" alt="DupFinder home dashboard in dark mode, showing recoverable space by category.">
+                <img src="assets/exact_light.png" width="664" height="1444" loading="lazy" alt="Exact duplicates screen in dark mode, showing a group header with a shortened SHA-256 hash.">
+                <img src="assets/swipe_light.png" width="664" height="1444" loading="lazy" alt="Swipe review — keep or delete, one photo at a time.">
               </div>
             </div>
             <div class="scrolly-dots" id="scrollydots"><span class="on"></span><span></span><span></span></div>
@@ -231,16 +242,16 @@
 
     <div class="shots reveal" style="margin-top:60px">
       <div class="shot"><figure>
-        <div class="frame"><img src="assets/large_light.png" loading="lazy" alt="Large Files screen listing the biggest videos and photos first"></div>
-        <figcaption><b>Large files</b> — biggest first, compress in place</figcaption>
+        <div class="frame"><img src="assets/large_light.png" width="664" height="1444" loading="lazy" alt="Large Files screen listing the biggest videos and photos first, with the size of each."></div>
+        <figcaption>Large files — biggest first, and the saving is measured after the run, not promised before it.</figcaption>
       </figure></div>
       <div class="shot"><figure>
-        <div class="frame"><img src="assets/home_dark.png" loading="lazy" alt="DupFinder home dashboard in dark mode"></div>
-        <figcaption><b>Dark mode</b> — first-class, not an afterthought</figcaption>
+        <div class="frame"><img src="assets/exact_dark.png" width="664" height="1444" loading="lazy" alt="Exact duplicates screen in dark mode, showing a group header with a shortened SHA-256 hash."></div>
+        <figcaption>Exact duplicates — the group header carries the first 12 characters of its hash, in either theme.</figcaption>
       </figure></div>
       <div class="shot"><figure>
-        <div class="frame"><img src="assets/exact_dark.png" loading="lazy" alt="Exact duplicates screen in dark mode"></div>
-        <figcaption><b>Proof, everywhere</b> — hashes in every theme</figcaption>
+        <div class="frame"><img src="assets/home_dark.png" width="664" height="1444" loading="lazy" alt="DupFinder home dashboard in dark mode, showing recoverable space by category."></div>
+        <figcaption>Dark mode — the same layout and the same numbers, not an afterthought.</figcaption>
       </figure></div>
     </div>
   </div>
@@ -248,25 +259,64 @@
 
 <section id="privacy">
   <div class="wrap">
-    <p class="sec-kicker">Check the labels yourself</p>
-    <h2>What the other cleaner apps collect.<br>And what we don't.</h2>
-    <p class="lead">These are the official App Privacy labels from the App Store — each app's own declaration to Apple. Verifying takes ten seconds on any store page.</p>
+    <p class="sec-kicker">Don&#x27;t take our word for it</p>
+    <h2>Nothing leaves your phone.<br>Here is how to check that yourself.</h2>
+    <p class="lead">The strongest privacy fact about DupFinder is not a sentence we wrote. Apple&#x27;s own App Privacy label on the App Store reads &quot;Data Not Collected&quot;. The app can say that because there is no networking code in it — nothing that could send a photo, a file name or a crash report anywhere, even if we wanted it to.</p>
+    <p class="lead" style="margin-bottom:18px">Five things you can confirm for yourself. Three of them are on DupFinder&#x27;s own App Store page; the other two are on your phone.</p>
     <div class="table-card reveal">
       <div class="table-scroll">
         <table>
-          <tr><th>App</th><th>Their privacy label</th><th>Price</th></tr>
-          <tr><td>Typical “cleaner” app A</td><td class="no">Tracks you across other apps · ads · device IDs</td><td class="no">$4.99 / week</td></tr>
-          <tr><td>Typical “cleaner” app B</td><td class="no">Tracks you · identifiers &amp; usage data for advertisers</td><td class="no">$36–96 / year</td></tr>
-          <tr><td>The “nice” free one</td><td class="warn">No tracking, but analytics &amp; diagnostics collected</td><td class="yes">Free</td></tr>
-          <tr class="self"><td><strong>DupFinder</strong></td><td class="yes">“Data Not Collected” — nothing. Zero.</td><td class="yes">Free forever</td></tr>
+          <tr><th>What to check</th><th>What you&#x27;ll find</th><th>Where to look</th></tr>
+          <tr><td><strong>The App Privacy label</strong></td><td class="yes">&quot;Data Not Collected&quot; — Apple&#x27;s wording, not ours. No data types listed, because none are declared.</td><td>The App Privacy panel on DupFinder&#x27;s App Store page</td></tr>
+          <tr><td><strong>In-App Purchases</strong></td><td class="yes">No such row. An app with anything to sell inside it has to list it here. There is nothing to unlock and nothing to upgrade.</td><td>The Information panel, below the screenshots</td></tr>
+          <tr><td><strong>The price</strong></td><td class="yes">Free, with no &quot;Offers In-App Purchases&quot; line beneath the Get button and no subscription group.</td><td>The top of the App Store page, under the app icon</td></tr>
+          <tr><td><strong>An account</strong></td><td class="yes">There isn&#x27;t one. The app opens straight onto a scan — no sign-up, no email address, no password, nothing to sign in to.</td><td>Open the app. First screen.</td></tr>
+          <tr><td><strong>What it asks permission for</strong></td><td class="yes">Your photo library, because that is where your duplicate files are. Contacts only if you open the duplicate contacts tool. It never asks for your location.</td><td>Settings, then Privacy &amp; Security, on your iPhone</td></tr>
         </table>
       </div>
     </div>
-    <p class="table-note">Independent research found 100% of reviewed phone-cleaner apps share user data with third parties, and 90% share device identifiers. DupFinder can't — it contains no networking code at all.</p>
+    <p class="table-note">There used to be a comparison table here, with other cleaner apps in the rows. We took it out. We cannot verify another developer&#x27;s data practices on your behalf, and you should not have to trust our summary of them. Every row above is about DupFinder, and each one takes about ten seconds to confirm.</p>
+    <p class="table-note">One distinction worth being exact about. This website counts page views with GoatCounter, which sets no cookies and stores nothing personal. That is the website. The app is a separate thing, and it has no networking code at all — not for analytics, not for crash reports, not for anything.</p>
 
     <div class="honest reveal" style="margin-top:34px">
+      <p class="sec-kicker">The uncomfortable parts</p>
       <h3 style="margin-bottom:6px">The honesty clause</h3>
-      <p style="color:var(--muted); font-size:.95rem">No iPhone app can clear other apps' caches or “boost” your phone — iOS forbids it. Apps claiming otherwise are showing animations. DupFinder tells you what actually frees space, and does the part an app truly can: your photos, videos, and files. The rest is in your hands.</p>
+      <p class="lead" style="margin-bottom:22px">Four things we would rather you heard from us than found out later.</p>
+      <div class="honest-item">
+        <h4>No app can speed up your phone</h4>
+        <p>iOS does not let one app reach into another app&#x27;s storage. So no iPhone app can clear another app&#x27;s cache, sweep up &quot;system&quot; space or make a phone faster — ours included. DupFinder works on the part an app is actually allowed to touch: your photos, videos, documents and contacts. In our experience that is where the space has usually gone anyway.</p>
+      </div>
+      <div class="honest-item">
+        <h4>In Files, a delete can be permanent</h4>
+        <p>Photos and videos go to Recently Deleted, where you have 30 days to change your mind. A folder you picked yourself works differently. The app asks iOS to move the file to the Trash first, and that is usually what happens — but if iOS refuses, because iCloud Drive is offline or a permission is missing, the file is removed outright. There is no undo for that one. It is the single sharpest edge in the app, so it belongs on this page rather than in a footnote.</p>
+      </div>
+      <div class="honest-item">
+        <h4>Two of the nine tools are judgement, not arithmetic</h4>
+        <p>An exact match is decided by the file&#x27;s own content fingerprint, and the app shows you that fingerprint on the group before you delete anything. Similar shots and blurry photos are estimates, and the app labels them that way. Similar shots compares each photo with the photos taken within two minutes of it, then groups the near-identical ones. The sharpness score covers photos only — not screenshots, not videos.</p>
+      </div>
+      <div class="honest-item">
+        <h4>What the folder scan leaves alone</h4>
+        <p>In a folder you pick, the scan reads ordinary files only. Hidden files, symbolic links and app packages are skipped deliberately. So it will not list everything inside a folder — and it will not touch what it skipped.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap">
+    <p class="sec-kicker" style="text-align:center">A note from the person who built it</p>
+    <h2 style="text-align:center; margin-bottom:34px">Why this exists, and why it costs nothing</h2>
+    <div class="letter reveal">
+      <p>Last year I started making videos. I was teaching myself how, which meant shooting take after take after take, and my iPhone was permanently full. Always at the wrong moment — right when I wanted to film, right when something worth keeping happened. Storage Almost Full.</p>
+      <p>So I did what everyone does and went looking for a cleaner app. Every one I tried wanted a subscription, five to ten dollars a month, or my data, or both. To delete files. On my own phone.</p>
+      <p>I have built software for 14 years. I grew up in India and have lived in Berlin for more than a decade, where I lead technology at a company. So I spent my evenings building the one I wanted: it runs entirely on your phone. No servers, no accounts, nothing collected — which is the whole reason it can cost nothing. There is nothing for me to run, so there is nothing to bill you for. <span class="aside">We are all paying for enough subscriptions already.</span></p>
+      <p>And one thing I cannot ignore. Back home in India, a lot of people pay for their iPhone in monthly instalments — to banks, sometimes to money lenders. Someone who is still paying off the phone should not have to pay again every month just to manage its storage. Not in India, not in Germany, not anywhere.</p>
+      <p>DupFinder is not magic and does not pretend to be. It does what an iPhone app is genuinely allowed to do: find duplicate files and show you the fingerprint behind every exact match, group shots that look near-identical, rank your photos by sharpness, shrink heavy videos, and tidy up duplicate contacts. What actually gets deleted stays your decision, every time. And your photos stay where they are, because there is nothing in this app that could send them anywhere.</p>
+      <p>As it stands today there is nothing to pay and nothing to cancel: no paid tier, no trial, no in-app purchases, no account. That is a statement about the app you can download this afternoon, not a prediction about next year — and I would rather put it that way round than make you a promise I cannot sign.</p>
+      <div class="sig">
+        <span class="ava">S</span>
+        <span><b>Sanjay Yadav</b><small>Founder · DupFinder is a product of TechNow GmbH, Berlin</small></span>
+      </div>
     </div>
   </div>
 </section>
@@ -275,20 +325,25 @@
   <div class="wrap">
     <p class="sec-kicker">No fine print</p>
     <h2>Questions, answered straight</h2>
-    <p class="lead"></p>
+    <p class="lead">Price, privacy, iPad, and exactly what happens to a file when you tap delete.</p>
     <div class="reveal">
-      <details><summary>Is it really free? What's the catch?</summary><p>Free forever, no catch — and here's why that's believable: the app has no servers, no cloud, no compute costs. Everything runs on your phone, so there is nothing for anyone to pay for. It cost a few weeks of one engineer's work, and that's already paid.</p></details>
-      <details><summary>Who built this?</summary><p>Sanjay Yadav — founder, 14 years in tech, grew up in India, based in Berlin for over a decade. DupFinder is a product of TechNow GmbH, Berlin — but it began as one person’s evenings, and he still uses it on his own phone every week.</p></details>
-      <details><summary>Can deleted photos be recovered?</summary><p>Yes — every deletion goes through iOS's own confirmation and lands in Recently Deleted, where it's recoverable for about 30 days.</p></details>
-      <details><summary>What does “similar” mean vs. “exact”?</summary><p>Exact = identical file content, proven by SHA-256 hash. Similar = visually near-identical retakes and bursts found by on-device analysis — clearly separated in the app so you always know which is which.</p></details>
-      <details><summary>Does anything leave my phone?</summary><p>No. The app has no networking code, so scanning, analysis, and deletion all happen on your device. There is nothing to opt out of because nothing is collected.</p></details>
-      <details><summary>Which iPhones does it support?</summary><p>iPhone running iOS 17 or later.</p></details>
+      <details><summary>Is DupFinder really free?</summary><p>Yes, in the plainest sense: there is no paid tier, no trial and no subscription, and the app has no in-app purchases at all. Nothing to pay, nothing to cancel, no account to create. It can be free because there is nothing to run — every scan happens on your phone, there are no servers behind it, so there is no bill to pass on to you.</p></details>
+      <details><summary>How do I find duplicate files on my iPhone?</summary><p>The Photos app&#x27;s own duplicates view covers photos and videos only. DupFinder also takes any folder you point it at in Files or iCloud Drive — Downloads, documents, exports — and compares the contents of the files inside it. Each file gets a SHA-256 fingerprint, and only files whose fingerprints match end up in a group, with a preview so you can see what you are about to delete. Hidden files, symlinks and app packages are skipped, so the app never reaches into another app&#x27;s internals.</p></details>
+      <details><summary>My iPhone says storage is full but I can&#x27;t find anything to delete. What is taking up the space?</summary><p>It is usually not one big thing. It is a few hundred near-identical photos from the same afternoon, screenshots you never cleared, a couple of long 4K videos, and documents sitting in Downloads in iCloud Drive. DupFinder sorts your media biggest first and shows what each group would give back, so you can see where the gigabytes actually are instead of guessing. What no iPhone app can do is clear another app&#x27;s caches or speed up your phone — iOS does not allow it, so DupFinder does not claim to.</p></details>
+      <details><summary>What is the difference between an exact duplicate and a similar photo?</summary><p>Exact means the contents match. The app takes a SHA-256 fingerprint of the original file and groups only files whose fingerprints are identical — a short piece of that fingerprint is shown on the group in the app. Similar is a judgement, not a match: on-device image analysis compares each photo with the photos taken within two minutes of it and groups the near-identical ones, with a sensitivity you can adjust and a swipe review for every group. One detail worth knowing — for a Live Photo the fingerprint is taken from the still image, not the paired video.</p></details>
+      <details><summary>Can I get something back after I delete it?</summary><p>Photos and videos: yes. They go through iOS&#x27;s own delete confirmation and land in Recently Deleted, where you can restore them for 30 days. Files in a folder you picked work differently. There the app asks the system to move the file to the Trash, which is what normally happens — but if iCloud or the folder&#x27;s permissions refuse, the file is removed outright and there is nothing to restore. So treat a folder deletion as final: look at the preview, then confirm.</p></details>
+      <details><summary>Can it find duplicate contacts as well?</summary><p>Yes. It groups contacts that share a phone number, an email address or a full name. Before anything changes you get a merge preview showing which contact will survive and exactly what gets copied onto it. Nothing is merged and nothing is deleted until you confirm.</p></details>
+      <details><summary>Do I need iCloud or an account?</summary><p>No. There is nothing to sign up for, no sign-in, and the app does not need iCloud — the scans run on the device. If you do use iCloud Photos and your originals live in the cloud, iOS fetches the original through Apple&#x27;s own Photos framework so the fingerprint is taken from the real file and not from a preview. That part is Apple&#x27;s; the app itself has no networking code.</p></details>
+      <details><summary>Does it work on iPad?</summary><p>Yes, and it is the real app rather than a stretched phone screen: on iPad you get a sidebar of tools with the detail view beside it. All nine tools behave the same on both devices. One download covers iPhone and iPad, and it needs iOS or iPadOS 17 or later.</p></details>
+      <details><summary>What happens to a group I decide to keep?</summary><p>Swipe a duplicate group right in Exact or Similar and the whole group goes on the keep list — those two scans stop offering it until you remove it. The keep list is its own screen: you can see everything on it and take anything off at any time. Review by month works differently — keeping there simply moves you to the next photo, and the next monthly pass starts from your whole library again. If you want, DupFinder can remind you weekly or monthly to come back.</p></details>
+      <details><summary>Does anything leave my phone?</summary><p>Nothing. The app contains no networking code — no requests, no uploads, no analytics inside the app — so there is no path for a photo to leave your phone. Apple&#x27;s own privacy label for DupFinder reads &quot;Data Not Collected&quot;, and that wording is Apple&#x27;s, not ours. One distinction worth making: this website counts page views with a privacy-friendly counter, described in our privacy policy. That is the website. The app collects nothing.</p></details>
     </div>
 
     <div class="final reveal">
-      <h2>Reclaim your storage today</h2>
-      <p class="lead" style="margin:8px auto 24px; max-width:none">Free on the App Store — no subscription, no account, no tracking.</p>
-      <a class="cta" href="https://apps.apple.com/app/id6796116419">Download on the App Store</a>
+      <h2>Find your duplicate files. Get the space back.</h2>
+      <p class="lead" style="margin:8px auto 24px; max-width:none">Free on the App Store today — no subscription, no in-app purchases, nothing to cancel. Every exact match shows you the evidence before you delete, and nothing leaves your phone.</p>
+      <a class="cta" href="https://apps.apple.com/app/id6796116419?ct=web-en-footer&amp;mt=8">Download on the App Store</a>
+      <p class="cta-note" style="margin-top:14px">iPhone and iPad · iOS 17 or later · free, no subscription, no in-app purchases, no account</p>
     </div>
   </div>
 </section>

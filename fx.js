@@ -65,7 +65,7 @@
   if (pair) {
     var hashEl = pair.querySelector(".pp-hash");
     var chipEl = pair.querySelector(".pp-chip");
-    var HASH = "sha256 · 7a22113996bc41f0";
+    var HASH = "sha256 · 247e92620638";
     function typeHash(i) {
       if (i <= HASH.length) {
         hashEl.textContent = HASH.slice(0, i) + (i < HASH.length ? "▍" : "");

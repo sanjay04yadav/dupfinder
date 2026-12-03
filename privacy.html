@@ -48,8 +48,20 @@
     <li>No analytics, no tracking, no advertising SDKs, no crash reporters.</li>
     <li>No network access of any kind — the app contains no networking code.</li>
     <li>Photo library access (which you grant through iOS) is used solely to scan and, on your
-        explicit confirmation, delete or compress items. Deletions go to iOS "Recently Deleted"
-        and are recoverable for about 30 days.</li>
+        explicit confirmation, delete or compress items. Deleted photos and videos go to iOS
+        "Recently Deleted" and are recoverable for about 30 days.</li>
+    <li>Contacts access is requested only when you open the duplicate-contacts tool. Matching and
+        merging happen on your device, nothing is written to your address book without your
+        confirmation, and a merge preview shows exactly which entry survives. Note that iOS has no
+        "Recently Deleted" for contacts, so a merge cannot be undone from inside the app.</li>
+    <li>A folder you pick yourself in Files or iCloud Drive is read only after you select it, and
+        only for the duration of that scan. When you delete a file there, the app asks iOS to move
+        it to the Trash; if the system refuses — iCloud Drive offline, a missing permission — the
+        file is removed permanently, and the app cannot report which of the two happened. Treat a
+        deletion in a picked folder as final.</li>
+    <li>Notifications are optional and entirely local. If you turn on the weekly or monthly review
+        reminder, it is scheduled on your device by iOS; no reminder is sent from a server, because
+        there is no server.</li>
     <li>The optional diagnostics log stores only counts, byte totals, and permission states on
         your device — never photo content or names. It leaves your phone only if you actively
         export and share it.</li>

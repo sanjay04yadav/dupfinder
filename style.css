@@ -128,7 +128,8 @@ h1 .grad {
   background: linear-gradient(92deg, var(--accent), var(--accent-2));
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
-.tagline { font-size: 1.15rem; color: var(--muted); margin: 20px 0 28px; max-width: 520px; }
+.tagline { font-size: 1.15rem; color: var(--muted); margin: 20px 0 18px; max-width: 520px; }
+.scope { font-size: .84rem; font-weight: 700; letter-spacing: .02em; color: var(--accent); margin: 0 0 26px; }
 .cta-row { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
 .cta {
   display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
@@ -237,6 +238,12 @@ h2 { font-size: clamp(1.6rem, 3.2vw, 2.2rem); letter-spacing: -0.02em; line-heig
 
 /* ── bento ── */
 .bento { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+.bento .grouplabel {
+  grid-column: span 6; margin: 10px 0 -2px;
+  font-size: .74rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--muted);
+}
+.bento .grouplabel:first-child { margin-top: 0; }
 .b-card {
   background: var(--card); border: 1px solid var(--border); border-radius: 20px;
   padding: 24px; grid-column: span 2; position: relative; overflow: hidden;
@@ -308,6 +315,10 @@ tr.self td { background: color-mix(in srgb, var(--good) 6%, transparent); }
   border-radius: 0 18px 18px 0; padding: 24px 28px; border-top: 1px solid var(--border);
   border-right: 1px solid var(--border); border-bottom: 1px solid var(--border);
 }
+.honest-item { padding-top: 16px; margin-top: 16px; border-top: 1px solid var(--border); }
+.honest-item:first-of-type { padding-top: 0; margin-top: 0; border-top: 0; }
+.honest-item h4 { font-size: .98rem; margin-bottom: 5px; letter-spacing: -0.01em; }
+.honest-item p { color: var(--muted); font-size: .93rem; }
 
 /* ── faq ── */
 details {
